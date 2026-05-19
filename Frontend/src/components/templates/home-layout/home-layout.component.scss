@@ -1,0 +1,41 @@
+$background-section-welcome: #fff;
+$color-of-user-name: #333;
+
+.section-welcome {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var($background-section-welcome);
+  margin: 10px 0 0 0;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+.head-nome {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  max-width: 134rem;
+  width: 100%;
+  padding: 2.4rem;
+  border-radius: 10px;
+}
+
+.photo-user {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 2rem;
+}
+
+.container-nome {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.nome-user {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var($color-of-user-name);
+  margin: 0;
+}

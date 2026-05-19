@@ -1,0 +1,138 @@
+$form-title-color: #000;
+$border-color-input: #ccc;
+$border-color-input-focus: #007bff;
+$form-button-color: #007bff;
+$form-button-font-color: #fff;
+$form-focused-button-color: #0056b3;
+$link-color: #007bff;
+$invalid-span-color: #ff0000;
+$error-image-color: #ff0000;
+
+/* Form containers */
+.form-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.form-container h2 {
+  margin: 0 0 20px 0;
+  color: $form-title-color;
+}
+
+/* Ativa o formulário */
+.active-form {
+  transform: translateX(0%);
+  opacity: 1;
+  z-index: 2;
+}
+
+/* desativa o outro formulário */
+.inactive-form {
+  transform: translateX(-100%);
+  opacity: 0;
+  z-index: 1;
+}
+
+/* estilo geral dos forms */
+.login-form,
+.cadastro-form {
+  width: 100%;
+  max-width: 300px;
+}
+
+.login-form input,
+.cadastro-form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: 1px solid $border-color-input;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+.login-form input:focus,
+.cadastro-form input:focus {
+  border-color: $border-color-input-focus;
+  outline: none;
+}
+
+.login-form button,
+.cadastro-form button {
+  width: 6rem;
+  padding: 12px;
+  background-color: $form-button-color;
+  border: none;
+  border-radius: 6px;
+  color: $form-button-font-color;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  margin: 10px 0 0 0;
+}
+
+.login-form button:hover,
+.cadastro-form button:hover {
+  background-color: $form-focused-button-color;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* conteiner de erro */
+.cont-error {
+  display: none;
+  align-items: center;
+  gap: 5px;
+  margin: 5px 0 0 0;
+}
+
+.cont-error.show {
+  display: block;
+}
+
+.span-error {
+  font-weight: bold;
+  font-size: 15px;
+  color: $invalid-span-color;
+}
+
+.img-error {
+  color: $error-image-color;
+  margin: 0 2px 0 0;
+  width: 20px;
+  height: 20px;
+}
+
+#span-senha-error {
+  margin: 0 0 15px 0;
+}
+
+/* link alternar forms */
+.signup-link {
+  margin: 15px 0 0 4rem;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  width: 100%;
+  align-items: start;
+}
+
+.signup-link .btn-mov {
+  font-size: 15px;
+  font-weight: 600;
+  color: $link-color;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}

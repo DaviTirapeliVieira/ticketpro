@@ -1,0 +1,21 @@
+$form-button-color: #007bff;
+$form-button-font-color: #fff;
+$form-focused-button-color: #0056b3;
+
+button {
+  width: 6rem;
+  padding: 12px;
+  background-color: $form-button-color;
+  border: none;
+  border-radius: 6px;
+  color: $form-button-font-color;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  margin: 10px 0 0 0;
+}
+
+button:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
